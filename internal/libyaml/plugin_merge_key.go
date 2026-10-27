@@ -130,10 +130,14 @@ func (c *Constructor) effectiveMapping(n *Node, keyType reflect.Type) *Node {
 		if c.mergeAliases == nil {
 			c.mergeAliases = make(map[*Node]*Node)
 		}
+		if c.mergeCrossed == nil {
+			c.mergeCrossed = make(map[*Node][]*Node)
+		}
 		for i, child := range resolved.Content {
 			copyChild := *child
 			result.Content[i] = &copyChild
 			c.mergeAliases[&copyChild] = c.originalMergeNode(child)
+			c.mergeCrossed[&copyChild] = append([]*Node{identity}, c.mergeCrossed[child]...)
 		}
 		return &result
 	}

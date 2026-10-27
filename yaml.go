@@ -93,6 +93,13 @@ func WithV4Defaults() Option {
 // Option allows configuring YAML loading and dumping operations.
 type Option = libyaml.Option
 
+// WithOccurrenceFunc selects original source nodes for OccurrenceTarget
+// values without traversing their payloads. Callback errors abort loading
+// with the selected node's location and preserve errors.Is and errors.As.
+func WithOccurrenceFunc(occurrence func(OccurrenceTarget, Occurrence) error) Option {
+	return libyaml.WithOccurrenceFunc(occurrence)
+}
+
 // WithIndent sets the number of spaces to use for indentation when
 // dumping YAML content.
 //

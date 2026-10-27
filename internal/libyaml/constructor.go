@@ -56,10 +56,13 @@ type Constructor struct {
 	aliasDepth     int
 	aliasCheck     func(aliasCount, constructCount int) error
 	formatError    func(*LoadError) string
+	aliasPath      []*Node
+	occurrence     func(OccurrenceTarget, Occurrence) error
 
 	mergePlugin  MergeKeyPlugin
 	mergeConfig  MergeKeyConfig
 	mergeAliases map[*Node]*Node
+	mergeCrossed map[*Node][]*Node
 }
 
 // NewConstructor creates a new Constructor initialized with the provided
@@ -79,6 +82,7 @@ func NewConstructor(opts *Options) *Constructor {
 		formatError:    opts.FormatLoadError,
 		mergePlugin:    plugin,
 		mergeConfig:    plugin.MergeKeyConfig(),
+		occurrence:     opts.OccurrenceFunc,
 	}
 }
 
@@ -98,6 +102,22 @@ func (c *Constructor) Construct(n *Node, out reflect.Value) (good bool) {
 	if out.Type() == nodeType {
 		out.Set(reflect.ValueOf(n).Elem())
 		return true
+	}
+	if out.CanAddr() {
+		if target, ok := out.Addr().Interface().(OccurrenceTarget); ok {
+			if c.occurrence == nil {
+				Fail(c.formatConstructorError(
+					fmt.Errorf("occurrence target %s requires WithOccurrenceFunc", out.Type()),
+					Mark{Line: n.Line, Column: n.Column},
+				))
+			}
+			crossed := append(append([]*Node(nil), c.aliasPath...), c.mergeCrossed[n]...)
+			occurrence := Occurrence{Node: c.originalMergeNode(n), Crossed: crossed}
+			if err := c.occurrence(target, occurrence); err != nil {
+				Fail(c.formatConstructorError(err, Mark{Line: n.Line, Column: n.Column}))
+			}
+			return true
+		}
 	}
 
 	switch n.Kind {
@@ -463,6 +483,7 @@ func (c *Constructor) constructMerge(n *Node, resolved any, out reflect.Value) b
 // document constructs a DocumentNode by processing its single content node.
 func (c *Constructor) document(n *Node, out reflect.Value) (good bool) {
 	c.mergeAliases = nil
+	c.mergeCrossed = nil
 	if len(n.Content) == 1 {
 		c.doc = n
 		c.Construct(n.Content[0], out)
@@ -486,7 +507,9 @@ func (c *Constructor) alias(n *Node, out reflect.Value) (good bool) {
 	}
 	c.aliases[identity] = true
 	c.aliasDepth++
+	c.aliasPath = append(c.aliasPath, n)
 	good = c.Construct(n.Alias, out)
+	c.aliasPath = c.aliasPath[:len(c.aliasPath)-1]
 	c.aliasDepth--
 	delete(c.aliases, identity)
 	return good
