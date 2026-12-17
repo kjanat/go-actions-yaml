@@ -23,7 +23,7 @@ Default Alias-Data behavior keeps anchors within each document; explicitly
 selecting its empty configuration enables stream scope.
 
 The reference YAML-parser package is a separate Go module.
-Importing the core `go.yaml.in/yaml/v4` module does not acquire its generated
+Importing the core `github.com/kjanat/go-actions-yaml` module does not acquire its generated
 code or dependencies.
 
 ## Direct Go use
@@ -33,9 +33,9 @@ directly.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    "go.yaml.in/yaml/v4/plugin/loaderlimits"
-    "go.yaml.in/yaml/v4/plugin/tabindent"
+    "github.com/kjanat/go-actions-yaml"
+    "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
+    "github.com/kjanat/go-actions-yaml/plugin/tabindent"
 )
 
 var value any
@@ -328,14 +328,14 @@ A null setting disables that one check.
 
 ### Reference YAML-parser implementation
 
-`go.yaml.in/yaml/v4/plugin/yamlparser/reference` adapts the generated Go parser
+`github.com/kjanat/go-actions-yaml/plugin/yamlparser/reference` adapts the generated Go parser
 from `github.com/yamlstar/yamlstar-plugin-parser-reference`.
 The canonical parser source remains in `yaml/yaml-reference-parser-clj`.
 It requires Go 1.24 or newer and does not need Clojure, Gloat, CGO, or a shared
 library at runtime.
 
 ```go
-import reference "go.yaml.in/yaml/v4/plugin/yamlparser/reference"
+import reference "github.com/kjanat/go-actions-yaml/plugin/yamlparser/reference"
 
 var value any
 err := yaml.Load(input, &value, yaml.WithPlugin(reference.New()))

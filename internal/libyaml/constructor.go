@@ -877,7 +877,7 @@ func (c *Constructor) prepare(n *Node, out reflect.Value) (newout reflect.Value,
 				err := fmt.Errorf(
 					"%s implements UnmarshalYAML(*%s.Node); "+
 						"v4 cannot invoke v3 Node hooks by default; "+
-						"migrate to *go.yaml.in/yaml/v4.Node or use "+
+						"migrate to *github.com/kjanat/go-actions-yaml.Node or use "+
 						"UnmarshalYAML(func(any) error) error",
 					out.Addr().Type(), nodeType.Elem().PkgPath())
 				c.TypeErrors = append(c.TypeErrors, c.formatConstructorError(

@@ -6,6 +6,6 @@
 //
 // Import a concrete version package to select a shipped formatter:
 //
-//	import errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
-//	import errorformatv4 "go.yaml.in/yaml/v4/plugin/errorformat/v4"
+//	import errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
+//	import errorformatv4 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v4"
 package errorformat

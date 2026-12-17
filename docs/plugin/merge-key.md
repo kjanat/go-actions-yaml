@@ -70,8 +70,8 @@ Repeated directives with `multiple: combine` are an extension to the draft.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    "go.yaml.in/yaml/v4/plugin/mergekey"
+    "github.com/kjanat/go-actions-yaml"
+    "github.com/kjanat/go-actions-yaml/plugin/mergekey"
 )
 
 opts := yaml.WithPlugin(mergekey.New(

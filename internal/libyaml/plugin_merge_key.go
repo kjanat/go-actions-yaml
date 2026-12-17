@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"go.yaml.in/yaml/v4/internal/plugin/mergekey"
+	"github.com/kjanat/go-actions-yaml/internal/plugin/mergekey"
 )
 
 // MergeKeyConfig configures merge-key recognition and conflict handling.

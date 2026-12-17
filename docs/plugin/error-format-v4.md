@@ -25,8 +25,8 @@ when you want an alternate position style.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    errorformatv4 "go.yaml.in/yaml/v4/plugin/errorformat/v4"
+    "github.com/kjanat/go-actions-yaml"
+    errorformatv4 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v4"
 )
 
 var out any
@@ -129,7 +129,7 @@ A plugin can accept format strings through its own constructor:
 import (
     "fmt"
 
-    "go.yaml.in/yaml/v4"
+    "github.com/kjanat/go-actions-yaml"
 )
 
 type printfErrors struct {

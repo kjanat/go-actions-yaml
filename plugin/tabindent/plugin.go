@@ -11,7 +11,7 @@ package tabindent
 import (
 	"fmt"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // Mode supplies loading and dumping defaults.

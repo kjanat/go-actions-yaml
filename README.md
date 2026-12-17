@@ -24,7 +24,7 @@ New features and routine bug fixes are developed in v4.
 |---|---|---|
 | [v2](https://github.com/yaml/go-yaml/tree/v2) | `go.yaml.in/yaml/v2` | Stable, frozen API; security fixes only |
 | [v3](https://github.com/yaml/go-yaml/tree/v3) | `go.yaml.in/yaml/v3` | Stable, frozen API; security fixes only |
-| [v4](https://github.com/yaml/go-yaml/tree/main) | `go.yaml.in/yaml/v4` | Stable; active development |
+| [v4](https://github.com/yaml/go-yaml/tree/main) | `github.com/kjanat/go-actions-yaml` | Stable; active development |
 
 **v4 is designed to be highly compatible with v3.**
 The classic `Unmarshal`, `Marshal`, `NewDecoder`, and `NewEncoder` entry points
@@ -37,7 +37,7 @@ handling, and custom unmarshaler details before upgrading.
 ## Get started
 
 ```bash
-go get go.yaml.in/yaml/v4
+go get github.com/kjanat/go-actions-yaml
 ```
 
 Load into structs, maps, slices, or your own types.
@@ -50,7 +50,7 @@ import (
     "fmt"
     "log"
 
-    "go.yaml.in/yaml/v4"
+    "github.com/kjanat/go-actions-yaml"
 )
 
 type Config struct {
@@ -84,7 +84,7 @@ Use `NewLoader` and `NewDumper` for streams and `yaml.Node` when you need
 access to tags, styles, anchors, comments, or source positions.
 Both constructors return an error; check it before using the stream.
 See the [runnable examples](example/README.md) and
-[API reference](https://pkg.go.dev/go.yaml.in/yaml/v4).
+[API reference](https://pkg.go.dev/github.com/kjanat/go-actions-yaml).
 
 ## The go-yaml CLI
 
@@ -94,7 +94,7 @@ Use it to inspect configuration, explore options, compare behavior, and make
 bug reports reproducible.
 
 ```bash
-go install go.yaml.in/yaml/v4/cmd/go-yaml@latest
+go install github.com/kjanat/go-actions-yaml/cmd/go-yaml@latest
 ```
 
 ![CLI demo: JSON conversion, nodes, options, and YAML pipelines.][cli-demo]
@@ -223,8 +223,8 @@ For example, set a nesting-depth limit directly in Go:
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    "go.yaml.in/yaml/v4/plugin/loaderlimits"
+    "github.com/kjanat/go-actions-yaml"
+    "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 )
 
 // Inside your loading function:
@@ -249,7 +249,7 @@ configuration, dependencies, and limitations of each processing path.
 
 | Start here | Learn how to |
 |---|---|
-| [API reference](https://pkg.go.dev/go.yaml.in/yaml/v4) | Use Go types, functions, and interfaces |
+| [API reference](https://pkg.go.dev/github.com/kjanat/go-actions-yaml) | Use Go types, functions, and interfaces |
 | [v3 to v4 migration](docs/v3-to-v4-migration.md) | Upgrade while preserving compatibility |
 | [Options guide](docs/options.md) | Control loading and output |
 | [Plugin guide](docs/plugin.md) | Configure or write extensions |

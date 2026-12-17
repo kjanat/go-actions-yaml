@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 type sourceFunc func([]byte) ([]yaml.PluginEvent, error)

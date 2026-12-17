@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	errorformatv4 "go.yaml.in/yaml/v4/plugin/errorformat/v4"
+	"github.com/kjanat/go-actions-yaml"
+	errorformatv4 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v4"
 )
 
 func TestDefaultLoadFormats(t *testing.T) {

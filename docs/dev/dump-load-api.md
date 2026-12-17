@@ -266,7 +266,7 @@ same simplicity with full options control.
 ### Marshal
 
 ```go
-import "go.yaml.in/yaml/v4"
+import "github.com/kjanat/go-actions-yaml"
 
 type Config struct {
     Name    string `yaml:"name"`
@@ -366,7 +366,7 @@ dumper.Dump(&doc1)
 dumper.Dump(&doc2)
 dumper.Dump(&doc3)
 dumper.Close()
-// Import errorformatv4 from go.yaml.in/yaml/v4/plugin/errorformat/v4.
+// Import errorformatv4 from github.com/kjanat/go-actions-yaml/plugin/errorformat/v4.
 // NewEncoder uses v3 output settings, unlimited line width and v4 error
 // formatting.
 ```
@@ -651,5 +651,5 @@ func MergeConfigs(files []string) ([]byte, error) {
 ## See Also
 
 - [Options Guide](../options.md) - Complete option reference
-- [API Documentation](https://pkg.go.dev/go.yaml.in/yaml/v4) - Full API
+- [API Documentation](https://pkg.go.dev/github.com/kjanat/go-actions-yaml) - Full API
   reference

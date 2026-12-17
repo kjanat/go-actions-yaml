@@ -15,7 +15,7 @@ package errorformatv4
 import (
 	"fmt"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 const defaultLoadFormat = "go-yaml load error in %s%s at %s: %s"

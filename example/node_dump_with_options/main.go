@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"log"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 func main() {

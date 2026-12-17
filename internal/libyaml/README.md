@@ -1,7 +1,7 @@
 # internal/libyaml
 
 This package implements the YAML processing pipeline used by the public
-`go.yaml.in/yaml/v4` API.
+`github.com/kjanat/go-actions-yaml` API.
 It includes the Go port of libyaml's low-level machinery and the stages that
 convert between YAML nodes and Go values.
 Applications should import the public package rather than this internal one.

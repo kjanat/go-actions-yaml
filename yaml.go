@@ -23,11 +23,11 @@ import (
 	"fmt"
 	"io"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
-	pluginreg "go.yaml.in/yaml/v4/internal/plugin"
-	errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
-	errorformatv4 "go.yaml.in/yaml/v4/plugin/errorformat/v4"
-	"go.yaml.in/yaml/v4/plugin/loaderlimits"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	pluginreg "github.com/kjanat/go-actions-yaml/internal/plugin"
+	errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
+	errorformatv4 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v4"
+	"github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 )
 
 //-----------------------------------------------------------------------------
@@ -337,7 +337,7 @@ type DepthContext = libyaml.DepthContext
 //
 // Example:
 //
-//	import "go.yaml.in/yaml/v4/plugin/loaderlimits"
+//	import "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 //	loader, err := yaml.NewLoader(reader,
 //	    yaml.WithPlugin(loaderlimits.New(loaderlimits.AliasNone())))
 //

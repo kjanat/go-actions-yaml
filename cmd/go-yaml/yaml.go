@@ -12,7 +12,7 @@ import (
 	"os"
 	"reflect"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // ProcessYAML reads YAML from reader and outputs formatted YAML

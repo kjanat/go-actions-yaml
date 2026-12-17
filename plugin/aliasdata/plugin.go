@@ -14,7 +14,7 @@ import (
 	"regexp"
 	"strings"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // Plugin stores reusable configuration. Sources are read once per context.

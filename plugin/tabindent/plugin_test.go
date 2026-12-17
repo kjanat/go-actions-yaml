@@ -6,10 +6,10 @@ import (
 	"sync"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
-	"go.yaml.in/yaml/v4/internal/testutil/datatest"
-	"go.yaml.in/yaml/v4/plugin/tabindent"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml/plugin/tabindent"
 )
 
 func TestLoadTabIndentation(t *testing.T) {

@@ -295,7 +295,7 @@ func (n *Node) SetString(s string) {
 // See the documentation for [yaml.Unmarshal] for details about the
 // conversion of YAML into a Go value.
 //
-// [yaml.Unmarshal]: https://pkg.go.dev/go.yaml.in/yaml/v4#Unmarshal
+// [yaml.Unmarshal]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#Unmarshal
 func (n *Node) Decode(v any) (err error) {
 	d := NewConstructor(DefaultOptions)
 	defer handleErr(&err)
@@ -375,7 +375,7 @@ func (n *Node) LoadWithAliasContext(v any, active []*Node, opts ...Option) (err 
 // See the documentation for [yaml.Marshal] for details about the
 // conversion of Go values into YAML.
 //
-// [yaml.Marshal]: https://pkg.go.dev/go.yaml.in/yaml/v4#Marshal
+// [yaml.Marshal]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#Marshal
 func (n *Node) Encode(v any) (err error) {
 	defer handleErr(&err)
 	// Use the 3-stage dump pipeline with round-trip to preserve styles
@@ -409,7 +409,7 @@ func (n *Node) Encode(v any) (err error) {
 // See the documentation for [yaml.Marshal] for details about the
 // conversion of Go values into YAML.
 //
-// [yaml.Marshal]: https://pkg.go.dev/go.yaml.in/yaml/v4#Marshal
+// [yaml.Marshal]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#Marshal
 func (n *Node) Dump(v any, opts ...Option) (err error) {
 	defer handleErr(&err)
 	o, err := ApplyOptions(opts...)

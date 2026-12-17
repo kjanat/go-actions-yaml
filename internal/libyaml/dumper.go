@@ -57,7 +57,7 @@ func NewDumper(w io.Writer, opts ...Option) (*Dumper, error) {
 //
 // See [yaml.Marshal] for details.
 //
-// [yaml.Marshal]: https://pkg.go.dev/go.yaml.in/yaml/v4#Marshal
+// [yaml.Marshal]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#Marshal
 func Dump(in any, opts ...Option) (out []byte, err error) {
 	defer handleErr(&err)
 
@@ -113,7 +113,7 @@ func Dump(in any, opts ...Option) (out []byte, err error) {
 // See the documentation for [yaml.Marshal] for details about the conversion of Go
 // values to YAML.
 //
-// [yaml.Marshal]: https://pkg.go.dev/go.yaml.in/yaml/v4#Marshal
+// [yaml.Marshal]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#Marshal
 func (d *Dumper) Dump(v any) (err error) {
 	defer handleErr(&err)
 

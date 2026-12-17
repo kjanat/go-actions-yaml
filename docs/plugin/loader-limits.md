@@ -9,8 +9,8 @@ Use this plugin when you need stricter limits, looser limits, or custom policy.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    "go.yaml.in/yaml/v4/plugin/loaderlimits"
+    "github.com/kjanat/go-actions-yaml"
+    "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 )
 
 loader, err := yaml.NewLoader(r, yaml.WithPlugin(loaderlimits.New()))

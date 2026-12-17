@@ -9,13 +9,13 @@ Named factories for configuration use `yaml.RegisterPlugin` instead.
 
 | Plugin | Import Path | Use When |
 |---|---|---|
-| [Merge-Key](merge-key.md) | `go.yaml.in/yaml/v4/plugin/mergekey` | You need merge controls or a replacement merge algorithm. |
-| [Alias-Data](alias-data.md) | `go.yaml.in/yaml/v4/plugin/aliasdata` | You need external anchor values, stream scope, or rejection of aliases. |
-| [Loader-Limits](loader-limits.md) | `go.yaml.in/yaml/v4/plugin/loaderlimits` | You need to relax, tighten, or replace YAML depth and alias safety limits. |
-| [Error-format v3](error-format-v3.md) | `go.yaml.in/yaml/v4/plugin/errorformat/v3` | You need v3-compatible error strings like `yaml: line 2: message`. |
-| [Error-format v4](error-format-v4.md) | `go.yaml.in/yaml/v4/plugin/errorformat/v4` | You need the v4 error format, different position text, or a starting point for custom formatters. |
-| [Tab-indent](../plugin.md#tab-indent-plugin) | `go.yaml.in/yaml/v4/plugin/tabindent` | You need tab-aware input or output indentation. |
-| [Reference YAML-parser](../plugin.md#reference-yaml-parser-implementation) | `go.yaml.in/yaml/v4/plugin/yamlparser/reference` | You need the optional reference parser in place of the built-in parser. |
+| [Merge-Key](merge-key.md) | `github.com/kjanat/go-actions-yaml/plugin/mergekey` | You need merge controls or a replacement merge algorithm. |
+| [Alias-Data](alias-data.md) | `github.com/kjanat/go-actions-yaml/plugin/aliasdata` | You need external anchor values, stream scope, or rejection of aliases. |
+| [Loader-Limits](loader-limits.md) | `github.com/kjanat/go-actions-yaml/plugin/loaderlimits` | You need to relax, tighten, or replace YAML depth and alias safety limits. |
+| [Error-format v3](error-format-v3.md) | `github.com/kjanat/go-actions-yaml/plugin/errorformat/v3` | You need v3-compatible error strings like `yaml: line 2: message`. |
+| [Error-format v4](error-format-v4.md) | `github.com/kjanat/go-actions-yaml/plugin/errorformat/v4` | You need the v4 error format, different position text, or a starting point for custom formatters. |
+| [Tab-indent](../plugin.md#tab-indent-plugin) | `github.com/kjanat/go-actions-yaml/plugin/tabindent` | You need tab-aware input or output indentation. |
+| [Reference YAML-parser](../plugin.md#reference-yaml-parser-implementation) | `github.com/kjanat/go-actions-yaml/plugin/yamlparser/reference` | You need the optional reference parser in place of the built-in parser. |
 
 ## Selecting Plugins
 

@@ -170,8 +170,8 @@ No registration or optional module is required.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    "go.yaml.in/yaml/v4/plugin/aliasdata"
+    "github.com/kjanat/go-actions-yaml"
+    "github.com/kjanat/go-actions-yaml/plugin/aliasdata"
 )
 
 plugin, err := aliasdata.New(

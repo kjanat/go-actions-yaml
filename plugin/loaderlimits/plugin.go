@@ -11,8 +11,8 @@
 // # Usage
 //
 //	import (
-//	    "go.yaml.in/yaml/v4"
-//	    "go.yaml.in/yaml/v4/plugin/loaderlimits"
+//	    "github.com/kjanat/go-actions-yaml"
+//	    "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 //	)
 //
 //	// Default limits
@@ -40,13 +40,13 @@ package loaderlimits
 import (
 	"fmt"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // DepthContext is an alias for the type used in depth check callbacks.
 // See [yaml.DepthContext] for field documentation.
 //
-// [yaml.DepthContext]: https://pkg.go.dev/go.yaml.in/yaml/v4#DepthContext
+// [yaml.DepthContext]: https://pkg.go.dev/github.com/kjanat/go-actions-yaml#DepthContext
 type DepthContext = libyaml.DepthContext
 
 // Plugin implements configurable safety limits for YAML parsing.

@@ -52,10 +52,10 @@ func TestCoreConsumersWithoutTextTemplate(t *testing.T) {
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			dir := t.TempDir()
-			module := fmt.Sprintf("module consumer\n\ngo 1.18\n\n"+
-				"require go.yaml.in/yaml/v4 v4.0.0\n"+
-				"replace go.yaml.in/yaml/v4 => %q\n", root)
-			source := "package main\nimport \"go.yaml.in/yaml/v4\"\n" +
+			module := fmt.Sprintf("module consumer\n\ngo 1.27.0\n\n"+
+				"require github.com/kjanat/go-actions-yaml v1.0.0\n"+
+				"replace github.com/kjanat/go-actions-yaml => %q\n", root)
+			source := "package main\nimport \"github.com/kjanat/go-actions-yaml\"\n" +
 				tc.imports + "\nfunc main() {\n" + tc.body + "\n}\n"
 			for name, data := range map[string]string{
 				"go.mod": module, "main.go": source,

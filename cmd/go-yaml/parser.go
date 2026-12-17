@@ -11,8 +11,8 @@ import (
 	"fmt"
 	"io"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // Parser provides access to the internal YAML Parser for CLI use

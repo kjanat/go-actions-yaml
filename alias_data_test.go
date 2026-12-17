@@ -15,9 +15,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/plugin/aliasdata"
-	"go.yaml.in/yaml/v4/plugin/loaderlimits"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/plugin/aliasdata"
+	"github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 )
 
 func TestAliasDataCases(t *testing.T) {

@@ -13,7 +13,7 @@ import (
 	"testing"
 	"unicode/utf16"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 func TestResolveType(t *testing.T) {

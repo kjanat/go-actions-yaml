@@ -6,11 +6,11 @@ package yaml
 import (
 	"errors"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
-	pluginreg "go.yaml.in/yaml/v4/internal/plugin"
-	"go.yaml.in/yaml/v4/plugin/aliasdata"
-	"go.yaml.in/yaml/v4/plugin/loaderlimits"
-	"go.yaml.in/yaml/v4/plugin/mergekey"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	pluginreg "github.com/kjanat/go-actions-yaml/internal/plugin"
+	"github.com/kjanat/go-actions-yaml/plugin/aliasdata"
+	"github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
+	"github.com/kjanat/go-actions-yaml/plugin/mergekey"
 )
 
 // ErrorFormatPlugin customizes how YAML load and dump errors are rendered.
@@ -21,7 +21,7 @@ import (
 //
 // Example usage:
 //
-//	import errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
+//	import errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
 //	loader, err := yaml.NewLoader(reader, yaml.WithPlugin(errorformatv3.New()))
 type ErrorFormatPlugin interface {
 	// FormatLoadError returns the string representation of a LoadError.
@@ -41,7 +41,7 @@ type ErrorFormatPlugin interface {
 //
 // Example usage:
 //
-//	import "go.yaml.in/yaml/v4/plugin/loaderlimits"
+//	import "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 //	loader, err := yaml.NewLoader(reader,
 //	    yaml.WithPlugin(loaderlimits.New(loaderlimits.AliasNone())))
 type LoaderLimitsPlugin interface {

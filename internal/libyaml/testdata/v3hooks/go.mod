@@ -1,11 +1,11 @@
-module go.yaml.in/yaml/v4/internal/libyaml/testdata/v3hooks
+module github.com/kjanat/go-actions-yaml/internal/libyaml/testdata/v3hooks
 
-go 1.18
+go 1.27.0
 
 require (
+	github.com/kjanat/go-actions-yaml v0.0.0-00010101000000-000000000000
 	go.yaml.in/yaml/v3 v3.0.5
-	go.yaml.in/yaml/v4 v4.0.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
-replace go.yaml.in/yaml/v4 => ../../../..
+replace github.com/kjanat/go-actions-yaml => ../../../..

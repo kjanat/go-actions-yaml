@@ -8,7 +8,7 @@ import (
 	"errors"
 	"fmt"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // Config controls merge recognition, repeated directives, and conflicts.

@@ -14,10 +14,10 @@ import (
 	"reflect"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
-	"go.yaml.in/yaml/v4/internal/testutil/assert"
-	"go.yaml.in/yaml/v4/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
 )
 
 func assertNodeEqual(t *testing.T, want *yaml.Node, got *yaml.Node) {
@@ -33,11 +33,11 @@ func assertNodeEqual(t *testing.T, want *yaml.Node, got *yaml.Node) {
 	}
 
 	if got.Kind != want.Kind {
-		t.Errorf("Kind mismatch: want: %q got: %q", want.Kind, got.Kind)
+		t.Errorf("Kind mismatch: want: %v got: %v", want.Kind, got.Kind)
 	}
 
 	if got.Style != want.Style {
-		t.Errorf("Style mismatch: want: %q got: %q", want.Style, got.Style)
+		t.Errorf("Style mismatch: want: %v got: %v", want.Style, got.Style)
 	}
 
 	if got.HeadComment != want.HeadComment {

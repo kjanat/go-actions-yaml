@@ -110,7 +110,7 @@ if ($reference_enabled) {
     push @plugins, {
         api => 'yaml-parser-reference',
         module => 'github.com/yamlstar/yamlstar-plugin-parser-reference',
-        wrapper => 'go.yaml.in/yaml/v4/plugin/yamlparser/reference',
+        wrapper => 'github.com/kjanat/go-actions-yaml/plugin/yamlparser/reference',
         wrapper_path => "$root/plugin/yamlparser/reference",
         upstream => $upstream,
         local => $local,
@@ -120,7 +120,7 @@ if ($reference_enabled) {
         source => <<'GO',
 package main
 
-import reference "go.yaml.in/yaml/v4/plugin/yamlparser/reference"
+import reference "github.com/kjanat/go-actions-yaml/plugin/yamlparser/reference"
 
 func init() {
 	compiledPluginRegistrations = append(
@@ -136,10 +136,10 @@ remove_tree($stage);
 make_path($stage);
 copy_tree("$root/cmd/go-yaml", $stage);
 
-run_go($stage, 'mod', 'init', 'go.yaml.in/yaml/v4/plugin-cli');
+run_go($stage, 'mod', 'init', 'github.com/kjanat/go-actions-yaml/plugin-cli');
 run_go($stage, 'mod', 'edit', '-go=1.24');
-run_go($stage, 'mod', 'edit', "-replace=go.yaml.in/yaml/v4=$root");
-run_go($stage, 'get', 'go.yaml.in/yaml/v4@v4.0.0-rc.6');
+run_go($stage, 'mod', 'edit', "-replace=github.com/kjanat/go-actions-yaml=$root");
+run_go($stage, 'get', 'github.com/kjanat/go-actions-yaml@v1.0.0');
 for my $plugin (@plugins) {
     write_file("$stage/$plugin->{api}.go", $plugin->{source});
     run_go($stage, 'mod', 'edit',

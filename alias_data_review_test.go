@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/plugin/aliasdata"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/plugin/aliasdata"
 )
 
 func TestAliasDataPrecomposedNodePolicy(t *testing.T) {

@@ -48,7 +48,7 @@ func pluginProxy(t *testing.T) string {
 import (
 	"fmt"
 	"strings"
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 type Plugin struct { prefix string }
@@ -79,11 +79,11 @@ func Register() error {
 }
 `
 	files := map[string]string{
-		"go.mod": "module " + module + "\n\ngo 1.18\n\n" +
-			"require go.yaml.in/yaml/v4 v4.0.0-rc.6\n",
+		"go.mod": "module " + module + "\n\ngo 1.27.0\n\n" +
+			"require github.com/kjanat/go-actions-yaml v1.0.0\n",
 		"parser/plugin.go": parser,
 		"extra/plugin.go": `package extra
-import "go.yaml.in/yaml/v4"
+import "github.com/kjanat/go-actions-yaml"
 func Register() error {
 	_, err := yaml.OptsYAML("plugin: {yaml-parser: fixture}")
 	return err

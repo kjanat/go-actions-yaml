@@ -1,7 +1,7 @@
 # Migrating from v3 to v4
 
 This guide will help you migrate your code from `go.yaml.in/yaml/v3`
-(or `gopkg.in/yaml.v3`) to `go.yaml.in/yaml/v4`.
+(or `gopkg.in/yaml.v3`) to `github.com/kjanat/go-actions-yaml`.
 
 ## Quick Migration Checklist
 
@@ -22,7 +22,7 @@ import "go.yaml.in/yaml/v3"
 
 **v4:**
 ```go
-import "go.yaml.in/yaml/v4"
+import "github.com/kjanat/go-actions-yaml"
 ```
 
 Update all import statements throughout your codebase.
@@ -309,7 +309,7 @@ V4 detects hooks using `gopkg.in/yaml.v3.Node` or
 `go.yaml.in/yaml/v3.Node` and returns a migration error instead of invoking
 them or silently decoding the struct without its hook.
 This applies to classic APIs and version presets as well as `Load`.
-For v4-specific implementations, use `go.yaml.in/yaml/v4.Node`.
+For v4-specific implementations, use `github.com/kjanat/go-actions-yaml.Node`.
 
 The legacy callback signature `UnmarshalYAML(func(any) error) error` is still
 recognized and can be used across v2, v3, and v4.
@@ -352,7 +352,7 @@ go test ./...
 
 # Verify YAML output formatting
 # Use the go-yaml CLI tool to compare
-go install go.yaml.in/yaml/v4/cmd/go-yaml@latest
+go install github.com/kjanat/go-actions-yaml/cmd/go-yaml@latest
 go-yaml -n testfile.yaml
 ```
 
@@ -382,7 +382,7 @@ output, err := yaml.Dump(&data,
 
 If you encounter issues during migration:
 
-- Check the [API documentation](https://pkg.go.dev/go.yaml.in/yaml/v4)
+- Check the [API documentation](https://pkg.go.dev/github.com/kjanat/go-actions-yaml)
 - Browse [examples](../example/README.md)
 - Open an [issue](https://github.com/yaml/go-yaml/issues)
 - Ask in [Slack](https://cloud-native.slack.com/archives/C08PPAT8PS7)
@@ -392,6 +392,6 @@ If you encounter issues during migration:
 - Explore the new [functional options](#functional-options)
 - Review the [examples](../example/README.md) directory
 - Read the [full API documentation](
-  https://pkg.go.dev/go.yaml.in/yaml/v4)
+  https://pkg.go.dev/github.com/kjanat/go-actions-yaml)
 - Try the [go-yaml CLI tool](../cmd/go-yaml/README.md) for
   debugging

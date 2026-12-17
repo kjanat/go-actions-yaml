@@ -17,10 +17,10 @@ import (
 	"strings"
 	"sync"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
-	pluginreg "go.yaml.in/yaml/v4/internal/plugin"
-	"go.yaml.in/yaml/v4/plugin/tabindent"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	pluginreg "github.com/kjanat/go-actions-yaml/internal/plugin"
+	"github.com/kjanat/go-actions-yaml/plugin/tabindent"
 )
 
 func main() {
@@ -460,10 +460,10 @@ func stageNative(root, stage, goTool string) error {
 		return err
 	}
 	for _, args := range [][]string{
-		{"mod", "init", "go.yaml.in/yaml/v4/config-cli"},
-		{"mod", "edit", "-go=1.18"},
-		{"mod", "edit", "-replace=go.yaml.in/yaml/v4=" + root},
-		{"get", "go.yaml.in/yaml/v4@v4.0.0-rc.6"},
+		{"mod", "init", "github.com/kjanat/go-actions-yaml/config-cli"},
+		{"mod", "edit", "-go=1.27.0"},
+		{"mod", "edit", "-replace=github.com/kjanat/go-actions-yaml=" + root},
+		{"get", "github.com/kjanat/go-actions-yaml@v1.0.0"},
 		{"mod", "tidy"},
 	} {
 		cmd := exec.Command(goTool, args...)

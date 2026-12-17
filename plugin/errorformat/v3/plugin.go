@@ -10,7 +10,7 @@ package errorformatv3
 import (
 	"fmt"
 
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // Plugin implements the v3-compatible YAML error formatter.

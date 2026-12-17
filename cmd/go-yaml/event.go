@@ -11,8 +11,8 @@ import (
 	"io"
 	"strconv"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // EventType represents the type of a YAML event

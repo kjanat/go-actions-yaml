@@ -33,8 +33,8 @@ and the historical v2 error style.
 
 ```go
 import (
-    "go.yaml.in/yaml/v4"
-    errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
+    "github.com/kjanat/go-actions-yaml"
+    errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
 )
 
 var out any

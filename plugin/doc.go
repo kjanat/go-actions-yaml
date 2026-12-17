@@ -37,9 +37,9 @@
 //
 // Import the plugin you need and register it with WithPlugin:
 //
-//	import "go.yaml.in/yaml/v4"
-//	import "go.yaml.in/yaml/v4/plugin/loaderlimits"
-//	import errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
+//	import "github.com/kjanat/go-actions-yaml"
+//	import "github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
+//	import errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
 //
 //	// Disable alias checking for documents with many aliases
 //	loader, err := yaml.NewLoader(reader,

@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/plugin/loaderlimits"
-	"go.yaml.in/yaml/v4/plugin/mergekey"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
+	"github.com/kjanat/go-actions-yaml/plugin/mergekey"
 )
 
 func TestMergeKeyCopiedAliasCycle(t *testing.T) {

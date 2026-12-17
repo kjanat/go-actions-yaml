@@ -8,7 +8,7 @@ package main
 import (
 	"fmt"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // TagDirectiveInfo represents a YAML %TAG directive

@@ -11,10 +11,10 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"go.yaml.in/yaml/v4"
-	errorformatv3 "go.yaml.in/yaml/v4/plugin/errorformat/v3"
-	errorformatv4 "go.yaml.in/yaml/v4/plugin/errorformat/v4"
-	"go.yaml.in/yaml/v4/plugin/loaderlimits"
+	"github.com/kjanat/go-actions-yaml"
+	errorformatv3 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v3"
+	errorformatv4 "github.com/kjanat/go-actions-yaml/plugin/errorformat/v4"
+	"github.com/kjanat/go-actions-yaml/plugin/loaderlimits"
 )
 
 // generateAliases builds YAML with n aliases referencing a large anchor.

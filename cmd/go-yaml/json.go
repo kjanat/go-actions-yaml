@@ -13,7 +13,7 @@ import (
 	"os"
 	"reflect"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // ProcessJSON reads YAML from reader and outputs JSON encoding

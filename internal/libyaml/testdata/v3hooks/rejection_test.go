@@ -9,8 +9,8 @@ import (
 	"testing"
 
 	v3 "go.yaml.in/yaml/v3"
-	"go.yaml.in/yaml/v4"
-	"go.yaml.in/yaml/v4/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
 	gopkgv3 "gopkg.in/yaml.v3"
 )
 
@@ -133,7 +133,7 @@ func TestV3HookRejection(t *testing.T) {
 						for _, text := range []string{
 							"UnmarshalYAML(*" + pkg + ".Node)",
 							"v4 cannot invoke v3 Node hooks",
-							"*go.yaml.in/yaml/v4.Node",
+							"*github.com/kjanat/go-actions-yaml.Node",
 							"UnmarshalYAML(func(any) error)",
 						} {
 							if !strings.Contains(err.Error(), text) {
