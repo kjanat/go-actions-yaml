@@ -11,8 +11,8 @@
 // # Usage
 //
 //	import (
-//	    "github.com/kjanat/go-actions-yaml/v5"
-//	    "github.com/kjanat/go-actions-yaml/v5/plugin/limit"
+//	    "github.com/kjanat/go-actions-yaml"
+//	    "github.com/kjanat/go-actions-yaml/plugin/limit"
 //	)
 //
 //	// Default limits
@@ -37,7 +37,7 @@ package limit
 import (
 	"fmt"
 
-	"github.com/kjanat/go-actions-yaml/v5/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 // DepthContext is an alias for the type used in depth check callbacks.

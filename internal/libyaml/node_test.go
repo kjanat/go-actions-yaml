@@ -9,8 +9,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
 )
 
 func TestNode(t *testing.T) {

@@ -79,18 +79,18 @@ Specifically, v3 of the `yaml` package:
 
 ## Installation and Usage
 
-The import path for the package is *github.com/kjanat/go-actions-yaml/v5*.
+The import path for the package is *github.com/kjanat/go-actions-yaml*.
 
 To install it, run:
 
 ```bash
-go get github.com/kjanat/go-actions-yaml/v5
+go get github.com/kjanat/go-actions-yaml
 ```
 
 
 ## API Documentation
 
-See: <https://pkg.go.dev/github.com/kjanat/go-actions-yaml/v5>
+See: <https://pkg.go.dev/github.com/kjanat/go-actions-yaml>
 
 
 ## API Stability
@@ -108,7 +108,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/kjanat/go-actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 var data = `
@@ -264,7 +264,7 @@ foo: &a1 bar
 You can also install it with:
 
 ```bash
-go install github.com/kjanat/go-actions-yaml/v5/cmd/go-yaml@latest
+go install github.com/kjanat/go-actions-yaml/cmd/go-yaml@latest
 ```
 
 

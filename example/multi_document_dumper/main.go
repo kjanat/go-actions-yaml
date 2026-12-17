@@ -9,7 +9,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/kjanat/go-actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 type Config struct {

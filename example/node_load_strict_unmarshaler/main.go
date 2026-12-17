@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/kjanat/go-actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // Config with strict field checking in custom unmarshaler

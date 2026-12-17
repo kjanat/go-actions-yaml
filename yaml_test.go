@@ -23,10 +23,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/kjanat/go-actions-yaml/v5"
-	"github.com/kjanat/go-actions-yaml/v5/internal/libyaml"
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
 )
 
 // negativeZero represents -0.0 for YAML test cases

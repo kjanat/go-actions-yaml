@@ -9,7 +9,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/assert"
 )
 
 // buildNodeFromSpec recursively builds a Node from a NodeSpec

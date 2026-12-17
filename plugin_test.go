@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5"
-	"github.com/kjanat/go-actions-yaml/v5/plugin/limit"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/plugin/limit"
 )
 
 // generateAliases builds YAML with n aliases referencing a large anchor.

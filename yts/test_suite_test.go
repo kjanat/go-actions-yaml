@@ -16,8 +16,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5"
-	"github.com/kjanat/go-actions-yaml/v5/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
 )
 
 var knownFailingTests = loadKnownFailingTests()

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // testBinary holds the path to the pre-built CLI binary for testing

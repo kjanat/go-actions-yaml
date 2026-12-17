@@ -1,3 +1,3 @@
-module github.com/kjanat/go-actions-yaml/v5
+module github.com/kjanat/go-actions-yaml
 
 go 1.18

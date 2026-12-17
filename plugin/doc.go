@@ -16,8 +16,8 @@
 //
 // Import the plugin you need and register it with WithPlugin:
 //
-//	import "github.com/kjanat/go-actions-yaml/v5"
-//	import "github.com/kjanat/go-actions-yaml/v5/plugin/limit"
+//	import "github.com/kjanat/go-actions-yaml"
+//	import "github.com/kjanat/go-actions-yaml/plugin/limit"
 //
 //	// Disable alias checking for documents with many aliases
 //	loader := yaml.NewLoader(data, yaml.WithPlugin(limit.New(limit.AliasNone())))

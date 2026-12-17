@@ -12,7 +12,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/kjanat/go-actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml"
 )
 
 // Token represents a YAML token with comment information

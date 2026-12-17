@@ -13,10 +13,10 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/kjanat/go-actions-yaml/v5"
-	"github.com/kjanat/go-actions-yaml/v5/internal/libyaml"
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
-	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/datatest"
+	"github.com/kjanat/go-actions-yaml"
+	"github.com/kjanat/go-actions-yaml/internal/libyaml"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/internal/testutil/datatest"
 )
 
 func assertNodeEqual(t *testing.T, want *yaml.Node, got *yaml.Node) {
