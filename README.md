@@ -1,7 +1,15 @@
-go.yaml.in/yaml
-===============
+actions-yaml
+============
 
 YAML Support for the Go Language
+
+`actions-yaml` is a fork of [go-yaml](https://github.com/yaml/go-yaml) that
+[actionlint](https://github.com/kjanat/actionlint) uses to read GitHub Actions
+workflows.
+`WithOccurrenceFunc` reports the source node of each value that it decodes into
+an `OccurrenceTarget`, and the resolver gives a plain scalar of the YAML 1.2
+core schema int or float pattern the tag `!!int` or `!!float` whatever its
+size.
 
 
 ## Introduction
@@ -71,18 +79,18 @@ Specifically, v3 of the `yaml` package:
 
 ## Installation and Usage
 
-The import path for the package is *go.yaml.in/yaml/v4*.
+The import path for the package is *github.com/kjanat/actions-yaml/v5*.
 
 To install it, run:
 
 ```bash
-go get go.yaml.in/yaml/v4
+go get github.com/kjanat/actions-yaml/v5
 ```
 
 
 ## API Documentation
 
-See: <https://pkg.go.dev/go.yaml.in/yaml/v4>
+See: <https://pkg.go.dev/github.com/kjanat/actions-yaml/v5>
 
 
 ## API Stability
@@ -100,7 +108,7 @@ import (
 	"fmt"
 	"log"
 
-	"go.yaml.in/yaml/v4"
+	"github.com/kjanat/actions-yaml/v5"
 )
 
 var data = `
@@ -256,7 +264,7 @@ foo: &a1 bar
 You can also install it with:
 
 ```bash
-go install go.yaml.in/yaml/v4/cmd/go-yaml@latest
+go install github.com/kjanat/actions-yaml/v5/cmd/go-yaml@latest
 ```
 
 
