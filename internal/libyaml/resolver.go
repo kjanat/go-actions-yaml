@@ -10,6 +10,7 @@ package libyaml
 
 import (
 	"encoding/base64"
+	"errors"
 	"fmt"
 	"math"
 	"regexp"
@@ -142,7 +143,7 @@ func resolve(tag string, in string) (rtag string, out any) {
 		case '.':
 			// Not in the map, so maybe a normal float.
 			floatv, err := strconv.ParseFloat(in, 64)
-			if err == nil {
+			if err == nil || errors.Is(err, strconv.ErrRange) {
 				return floatTag, floatv
 			}
 
@@ -166,13 +167,20 @@ func resolve(tag string, in string) (rtag string, out any) {
 					return intTag, intv
 				}
 			}
+			beyondInt64 := errors.Is(err, strconv.ErrRange)
 			uintv, err := strconv.ParseUint(plain, 0, 64)
 			if err == nil {
 				return intTag, uintv
 			}
+			if beyondInt64 && coreSchemaDecimalInt.MatchString(in) {
+				floatv, err := strconv.ParseFloat(in, 64)
+				if err == nil || errors.Is(err, strconv.ErrRange) {
+					return intTag, floatv
+				}
+			}
 			if yamlStyleFloat.MatchString(plain) {
 				floatv, err := strconv.ParseFloat(plain, 64)
-				if err == nil {
+				if err == nil || plain == in && errors.Is(err, strconv.ErrRange) {
 					return floatTag, floatv
 				}
 			}
@@ -199,6 +207,10 @@ var negativeZero = math.Copysign(0.0, -1.0)
 // yamlStyleFloat matches floating-point numbers in YAML style (including
 // scientific notation and numbers starting with a dot).
 var yamlStyleFloat = regexp.MustCompile(`^[-+]?(?:\.[0-9]+|[0-9]+(?:\.[0-9]*)?)(?:[eE][-+]?[0-9]+)?$`)
+
+// coreSchemaDecimalInt matches the decimal integers of the YAML 1.2 core
+// schema, which resolve to !!int whatever their size.
+var coreSchemaDecimalInt = regexp.MustCompile(`^[-+]?[0-9]+$`)
 
 // allowedTimestampFormats lists the timestamp formats supported by the
 // resolver.
