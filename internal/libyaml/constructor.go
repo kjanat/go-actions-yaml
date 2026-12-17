@@ -325,6 +325,9 @@ func (c *Constructor) constructInt(n *Node, resolved any, out reflect.Value) boo
 		case uint64:
 			out.SetFloat(float64(resolved))
 			return true
+		case float64:
+			out.SetFloat(resolved)
+			return true
 		}
 	case reflect.String:
 		// Allow int to string conversion
