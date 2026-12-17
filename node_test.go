@@ -32,11 +32,11 @@ func assertNodeEqual(t *testing.T, want *yaml.Node, got *yaml.Node) {
 	}
 
 	if got.Kind != want.Kind {
-		t.Errorf("Kind mismatch: want: %q got: %q", want.Kind, got.Kind)
+		t.Errorf("Kind mismatch: want: %v got: %v", want.Kind, got.Kind)
 	}
 
 	if got.Style != want.Style {
-		t.Errorf("Style mismatch: want: %q got: %q", want.Style, got.Style)
+		t.Errorf("Style mismatch: want: %v got: %v", want.Style, got.Style)
 	}
 
 	if got.HeadComment != want.HeadComment {
