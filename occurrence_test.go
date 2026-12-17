@@ -168,8 +168,10 @@ func TestOccurrenceRequiresCallback(t *testing.T) {
 	}
 }
 
-type occurrenceCount struct{ aliases, constructions int }
-type occurrenceCounts []occurrenceCount
+type (
+	occurrenceCount  struct{ aliases, constructions int }
+	occurrenceCounts []occurrenceCount
+)
 
 func (*occurrenceCounts) CheckDepth(int, *yaml.DepthContext) error { return nil }
 
