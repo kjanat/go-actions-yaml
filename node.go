@@ -1,6 +1,6 @@
 package yaml
 
-import "github.com/kjanat/go-yaml/v4/internal/libyaml"
+import "github.com/kjanat/actions-yaml/v5/internal/libyaml"
 
 // -----------------------------------------------------------------------------
 // Node-related type aliases and constants

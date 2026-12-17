@@ -11,7 +11,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/kjanat/go-yaml/v4"
+	"github.com/kjanat/actions-yaml/v5"
 )
 
 // ProcessYAML reads YAML from reader and outputs formatted YAML

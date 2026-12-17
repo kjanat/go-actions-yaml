@@ -11,7 +11,7 @@ package yaml
 //
 // Example usage:
 //
-//	import "github.com/kjanat/go-yaml/v4/plugin/limit"
+//	import "github.com/kjanat/actions-yaml/v5/plugin/limit"
 //	loader := yaml.NewLoader(data, yaml.WithPlugin(limit.New(limit.AliasNone())))
 type LimitPlugin interface {
 	// CheckDepth is called when the parser increases nesting depth.

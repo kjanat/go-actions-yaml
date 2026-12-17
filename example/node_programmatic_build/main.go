@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/kjanat/go-yaml/v4"
+	"github.com/kjanat/actions-yaml/v5"
 )
 
 func main() {

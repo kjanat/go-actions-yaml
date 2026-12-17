@@ -10,7 +10,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/kjanat/go-yaml/v4"
+	"github.com/kjanat/actions-yaml/v5"
 )
 
 type Config struct {

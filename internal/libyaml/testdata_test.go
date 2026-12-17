@@ -19,8 +19,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kjanat/go-yaml/v4/internal/testutil/assert"
-	"github.com/kjanat/go-yaml/v4/internal/testutil/datatest"
+	"github.com/kjanat/actions-yaml/v5/internal/testutil/assert"
+	"github.com/kjanat/actions-yaml/v5/internal/testutil/datatest"
 )
 
 // NodeSpec describes an input node for pipeline stage tests.
