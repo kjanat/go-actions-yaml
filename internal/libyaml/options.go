@@ -89,8 +89,8 @@ type Option func(*Options) error
 
 // WithOccurrenceFunc selects source occurrences for [OccurrenceTarget] values.
 // The callback runs synchronously during construction, before document, alias,
-// null, or payload processing. Its error aborts the load, preserving errors.Is
-// and errors.As and adding the selected node's location.
+// null, or payload processing. Its error aborts the load, preserving
+// [errors.Is] and [errors.As] and adding the selected node's location.
 //
 // The callback must not mutate the source graph or resume the active load.
 // Independent nested loads are permitted. Targets require a non-nil callback.

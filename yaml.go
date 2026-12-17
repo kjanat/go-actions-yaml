@@ -95,7 +95,7 @@ type Option = libyaml.Option
 
 // WithOccurrenceFunc selects original source nodes for OccurrenceTarget
 // values without traversing their payloads. Callback errors abort loading
-// with the selected node's location and preserve errors.Is and errors.As.
+// with the selected node's location and preserve [errors.Is] and [errors.As].
 func WithOccurrenceFunc(occurrence func(OccurrenceTarget, Occurrence) error) Option {
 	return libyaml.WithOccurrenceFunc(occurrence)
 }
