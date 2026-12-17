@@ -11,7 +11,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/kjanat/actions-yaml/v5/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
 )
 
 func TestWriter(t *testing.T) {

@@ -12,7 +12,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/kjanat/actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml/v5"
 )
 
 // ProcessJSON reads YAML from reader and outputs JSON encoding

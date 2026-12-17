@@ -17,7 +17,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/kjanat/actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml/v5"
 )
 
 // version is the current version of the go-yaml CLI tool.
@@ -659,7 +659,7 @@ func ProcessNodeUnmarshal(reader io.Reader, profuse bool) error {
 func printHelp() {
 	fmt.Printf(`go-yaml version %s
 
-The 'go-yaml' tool shows how the github.com/kjanat/actions-yaml/v5 library handles YAML both
+The 'go-yaml' tool shows how the github.com/kjanat/go-actions-yaml/v5 library handles YAML both
 internally and externally. It is a tool for testing and debugging the library.
 
 It reads YAML input text from stdin or a file and writes results to stdout.

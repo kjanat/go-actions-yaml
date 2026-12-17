@@ -8,7 +8,7 @@ package libyaml
 import (
 	"testing"
 
-	"github.com/kjanat/actions-yaml/v5/internal/testutil/assert"
+	"github.com/kjanat/go-actions-yaml/v5/internal/testutil/assert"
 )
 
 func TestDesolver(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/kjanat/actions-yaml/v5"
+	"github.com/kjanat/go-actions-yaml/v5"
 )
 
 type aliasContextCounts struct{ aliases, constructions int }
